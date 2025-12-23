@@ -1,5 +1,11 @@
 AI Resume Screener — Machine Learning Resume Analyzer
 
+**Attribution Notice**  
+This repository is a **portfolio copy of a group project** developed collaboratively as part of an academic course.
+
+**Original Group Repository:**  
+https://github.com/Abu-Jarjis/368_Group-11_RESUME_SCREENEr
+
 This project is an AI-powered resume analysis web application. It allows users to upload a PDF resume and also paste a job description. The backend uses a machine-learning model (Logistic Regression + TF-IDF) trained on real resume/job description datasets from "Kaggle" to compute a score, generate feedback, and provided suggestions.
 
 The system consists of:
@@ -7,7 +13,12 @@ The system consists of:
 - Frontend: React-based UI for upload, job description input, and score visualization
 - ML: Resume–JD matching model using TF-IDF + Logistic Regression
 
-nyone can clone and run this project locally by following the instructions below.
+## My Contributions
+- Designed and trained the TF-IDF + Logistic Regression matching model  
+- Developed logic to combine model confidence with keyword relevance  
+- Assisted with frontend–backend integration
+
+anyone can clone and run this project locally by following the instructions below.
 
 1. Clone the Repository
 - git clone <https://github.com/Abu-Jarjis/368_Group-11_RESUME_SCREENEr.git>
